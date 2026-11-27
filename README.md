@@ -1,3 +1,5 @@
+> **Archived duplicate.** Continue in [TanishC4444/ProsperEagleShack](https://github.com/TanishC4444/ProsperEagleShack). This repository's source branches and release tags are preserved there under `history/EagleShack/`. The old copy remains available read-only.
+
 # Eagle Shack — original website
 
 The original static school-store website for Prosper High School. This project
