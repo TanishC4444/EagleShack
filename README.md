@@ -1,17 +1,11 @@
-> **Archived duplicate.** Continue in [TanishC4444/ProsperEagleShack](https://github.com/TanishC4444/ProsperEagleShack). This repository's source branches and release tags are preserved there under `history/EagleShack/`. The old copy remains available read-only.
+# EagleShack — Archived
 
-# Eagle Shack — original website
+Earlier school-store landing page. The maintained storefront and Firebase setup are in ProsperEagleShack.
 
-The original static school-store website for Prosper High School. This project
-is separate from HedgeX, the paper-trading application. Its old browser title
-incorrectly named HedgeX; the title and page metadata now match the store.
+## Continue in the maintained repository
 
-**Maintained project:** [ProsperEagleShack](https://github.com/TanishC4444/ProsperEagleShack)  
-**Store preview:** [Open the maintained website](https://tanishc4444.github.io/ProsperEagleShack/)
+**[TanishC4444/ProsperEagleShack](https://github.com/TanishC4444/ProsperEagleShack)** contains current setup instructions, checks, and project documentation. Use that repository for new work.
 
-This repository retains the original page and its Git history. A notice on the
-page points visitors to the maintained version. Its historical content should
-not be treated as current store pricing, staffing, or operating information.
+## Preserved history
 
-To view the original locally, run `python3 -m http.server 8000` and open
-`http://localhost:8000`. There is no build step.
+This repository remains read-only for provenance. Its original source branches and release tags are retained in the maintained repository under `history/EagleShack/`. Earlier README revisions remain available in Git history. Archiving does not delete source or commits.
